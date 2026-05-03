@@ -1,0 +1,27 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="pember.qq.unramhub">
+
+    <application
+        android:allowBackup="true"
+        android:label="SafeReport"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.UnramHub">
+
+        <!-- LAUNCHER -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- INPUT SCREEN -->
+        <activity
+            android:name=".ui.input.InputActivity"
+            android:exported="true" />
+
+    </application>
+</manifest>
